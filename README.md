@@ -46,5 +46,5 @@ Start with what I've built:
 
 ## Connect
 
-- 📬 Newsletter: **My Agent Said** [https://substack.com/@myagentsaid]
-- 💼 LinkedIn: [linkedin.com/in/ijeomaofonagoro](https://linkedin.com/in/ijeomaofonagoro)
+- 📬 Newsletter: **My Agent Said** [@myagentsaid](https://substack.com/@myagentsaid)
+- 💼 LinkedIn: [Ijeoma Ofonagoro](https://linkedin.com/in/ijeomaofonagoro)
