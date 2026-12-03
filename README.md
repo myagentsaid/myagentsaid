@@ -4,7 +4,6 @@
 
 My background is in HR and talent: I've led performance management, managed annual performance review processes, coached leaders through difficult challenges, and handled employee escalations. I hold a Master of Social Work – Community and Social Development from Case Western Reserve University, I'm trained in human-centered design, and I work as a facilitator. This GitHub is where I show how I apply AI to real People work.
 
-**Training:** Outskill AI Generalist Accelerator [add: completed / in progress, and date]
 
 ---
 
